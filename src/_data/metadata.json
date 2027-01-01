@@ -1,5 +1,6 @@
 {
   "title": "[Agent Name] — CENTURY 21 [Office Name]",
   "description": "Local real estate agent helping [City, State] families buy and sell with confidence.",
-  "language": "en"
+  "language": "en",
+  "socialImage": "/img/hero/realty-hero.jpg"
 }

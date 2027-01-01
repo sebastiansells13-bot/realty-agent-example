@@ -21,7 +21,8 @@
   nav ul {
     list-style: none;
     display: flex;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
     margin: 0;
     padding: 0;
   }
@@ -90,7 +91,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(17, 17, 17, 0.55), rgba(17, 17, 17, 0.65));
+    background: linear-gradient(180deg, rgba(17, 17, 17, 0.65), rgba(17, 17, 17, 0.75));
     z-index: -1;
   }
 
@@ -99,7 +100,7 @@
   }
 
   .hero__title {
-    color: $color-accent;
+    color: #f0d98a; // pale gold: the brand gold disappears against the photo
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.06em;
@@ -127,7 +128,7 @@
 
   a {
     text-decoration: none;
-    color: $color-accent;
+    color: $color-accent-text;
     font-weight: 600;
     white-space: nowrap;
   }
@@ -137,7 +138,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
   gap: 2rem;
-  padding: 2rem 0 4rem;
+  padding-block: 2rem 4rem;
 }
 
 .service-card {
@@ -153,6 +154,7 @@
 
 .service-card__icon {
   width: calc(100% + 3rem);
+  max-width: none; // override img { max-width: 100% } so it reaches both card edges
   margin: -1.5rem -1.5rem 1rem;
   aspect-ratio: 16 / 10;
   object-fit: cover;
@@ -163,7 +165,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
   gap: 2rem;
-  padding: 1.5rem 0 1rem;
+  padding-block: 1.5rem 1rem;
 }
 
 .listing-card {
@@ -209,7 +211,7 @@
 }
 
 .listing-card__price {
-  color: $color-accent;
+  color: $color-accent-text;
   font-weight: 700;
   font-size: 1.25rem;
   margin: 0;
@@ -224,7 +226,7 @@
 
 // Testimonials
 .testimonials {
-  padding: 1rem 0 4rem;
+  padding-block: 1rem 4rem;
 
   h2 {
     text-align: center;
@@ -285,7 +287,7 @@
 }
 
 .agent-bio__title {
-  color: $color-accent;
+  color: $color-accent-text;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -313,7 +315,7 @@
 }
 
 .contact-details {
-  padding: 2rem 0 1rem;
+  padding-block: 2rem 1rem;
 
   dt {
     font-weight: 700;
